@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #Container{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            background-color:white;
+            color:black;
+            height:100vh;
+        }
+        button{
+            padding:10px 20px 10px 20px;
+            width:100px;
+            height:50px;
+            margin:10px;
+            border-radius:10px;
+            border:1px solid orange;
+            cursor:pointer;
+        }
+        #run{
+            background-color:green;
+        }
+        #love{
+            background-color:red;
+        }
+        #play{
+            background-color:blue;
+        }
+        img{
+            width:300px;
+            height:300px;
+            border-radius:50%;
+        }
+    </style>
+</head>
+<body>
+    <div id="Container">
+        <img id="cat_image" src="https://i.pinimg.com/736x/22/97/f4/2297f40f56fcde5243070b98375f3993.jpg" alt="Dog">
+    <div>
+        <button id="run" onclick="catactivity('https://media.tenor.com/anFDxPzJV3gAAAAM/cat-running.gif')">run</button>
+        <button id="love" onclick="catactivity('https://i.pinimg.com/originals/8a/02/e2/8a02e2fe53088466a6f9e53faf8590ce.gif')">love</button>
+        <button id="play" onclick="catactivity('https://media1.tenor.com/images/023c14edc9147327e1736e177f227f25/tenor.gif?itemid=7183469')">play</button>
+    </div>  
+        <script>
+            function catactivity(url){
+                let cur_item=document.getElementById('cat_image')
+                cur_item.src=url;
+            }
+        </script>
+</body>
+</html>

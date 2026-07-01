@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="data">Roll no</h1>
+    <p id="text">Name</p>
+    <img id="pic" src="https://wallpapers.oneindia.com/ph-1024x768/2018/10/prabhas_1540272625140.jpg">
+    <button id="btn">Click here</button>
+    <div id="container">
+    </div>
+    </div>
+    <script>
+//      let products =[{
+//     "id": 1,
+//     "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+//     "price": 109.95,
+//     "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+//     "category": "men's clothing",
+//     "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+//     "rating": {
+//       "rate": 3.9,
+//       "count": 120
+//     }
+//   },
+//   {
+//     "id": 2,
+//     "title": "Mens Casual Premium Slim Fit T-Shirts ",
+//     "price": 22.3,
+//     "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.",
+//     "category": "men's clothing",
+//     "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
+//     "rating": {
+//       "rate": 4.1,
+//       "count": 259
+//     }
+//   },
+//   {
+//     "id": 3,
+//     "title": "Mens Cotton Jacket",
+//     "price": 55.99,
+//     "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
+//     "category": "men's clothing",
+//     "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
+//     "rating": {
+//       "rate": 4.7,
+//       "count": 500
+//     }
+//   },
+//   {
+//     "id": 4,
+//     "title": "Mens Casual Slim Fit",
+//     "price": 15.99,
+//     "description": "The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.",
+//     "category": "men's clothing",
+//     "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
+//     "rating": {
+//       "rate": 2.1,
+//       "count": 430
+//     }
+//   },
+//   {
+//     "id": 5,
+//     "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+//     "price": 695,
+//     "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
+//     "category": "jewelery",
+//     "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+//     "rating": {
+//       "rate": 4.6,
+//       "count": 400
+//     }
+//   }
+// ]
+<!-- // for(i=0;i<products.length-1;i++){
+//     console.log(products[1].title)
+//     document.write(products[1].title+"<br>")
+//     document.writeln(`<img src="${products[1].image}">`)
+// } -->
+// var a=10;
+// {
+//   console.log(a);
+// }
+// let b=20;
+// {
+//   let b=40;
+//   b=50;
+//   console.log(b);
+
+// }
+// const c=30;
+// {
+//   console.log(c);
+// }
+// console.log(document);
+// console.log(window);
+// var a=10;
+// console.log(window.a);
+// var a = 30;
+// function first(){
+//     console.log(a);
+// }
+// first()
+// console.log(e);
+// var e=100;
+console.clear();
+// console.group("my group");
+// console.log("name:", "john");
+// console.log("age:", 30);
+// console.log("groupend");
+// console.groupEnd("my group");
+// console.time("my time");
+// {
+// <!-- //   for(i=0;i<10000;i++){
+//       console.log(i);
+// //   }
+// // }
+// console.timeEnd("my time");
+// console.table(name=['reshu','riyu','rafiya'],age=[20,30,40],city=['delhi','hyd','kerala']);
+// // string
+// let str="hello";
+// console.log(str);
+// let str1='hello';
+// console.log(str1);
+// let str2=`hello
+//           world 
+//           hai 
+//           js`;
+// console.log(str2);
+// console.log("hello one line \n hai two line \n js three line");
+// str3="aaju";
+// console.log(`${str3}`);
+// let num=1234;
+// console.log(num);
+// console.log(typeof num);
+// let num1=12.35;
+// console.log(num1);
+// console.log(typeof num1);
+// let num2=1e6;     
+// console.log(num2);
+// console.log(typeof num2);
+// let bool=true;
+// console.log(bool);  
+// let bool1=false;
+// console.log(bool1,bool);
+// console.log(true+false);
+// console.log(num(!false));
+// console.log(num(!true));
+// a=1000n;
+// console.log(typeof a);
+// console.log(0=="0");
+// console.log(0==="0");
+// let num=100000;
+//  console.log(typeof num);
+//  console.log(typeof typeof num);
+// let num0=Symbol('1234');
+// console.log(typeof num0);
+// console.log(40-10);
+// console.log(10+"30");
+// console.log("10"+30);
+// console.log(10+ +"30");
+// if (true){
+//     var a=10;
+//     let b=20;
+//     const c=30;
+//     console.log(a,b,c);
+// }
+// else{
+//     console.log("condition is not true"); 
+// }
+//  if(age>18){ -->
+//     console.log("you are eligible for vote");
+// }
+// else{
+//     console.log("you are not eligible for vote");
+// }
+// let user="resh";
+// let password="1234";
+// if(user=="resh" && password=="1234")
+// {
+//     console.log("login successsfully");
+// } 
+// else{
+//     console.log("invalid user or password");
+// }
+// 
+// 
+// Assignment opertors
+// a=10;
+// console.log(a);
+// a+=5;
+// console.log(a);
+// a-=5;
+// console.log(a);
+// a*=5;
+// console.log(a);
+// a/=5;   
+// console.log(a);
+// a%=5;   
+// console.log(a);
+// increment and decrement operators
+// a=10;
+// console.log(a++);
+// console.log(a);
+// console.log(++a);
+// console.log(a);
+// a=20;
+// console.log(a--);
+// console.log(a);
+// console.log(--a);
+// console.log(a);
+// let a=10;
+// let b=20;
+// console.log(a==b);
+// console.log(a!=b);
+// console.log(a>b);
+// console.log(a<b);
+// console.log(a>=b);
+// console.log(a<=b);
+// a=10;
+// b="10";
+// console.log(a==b);
+// console.log(a===b);
+// console.log(a!==b);
+// a=20;
+// b=30;
+// res=(a>b)?"a is greater":"b is greater";
+// console.log(res);
+// let day=prompt("enter the day number");
+// let switch(day){
+//     case 1:
+//         console.log("sunday");
+//         break;
+//     case 2:
+//         console.log("monday");
+//         break;  
+//     case 3:
+//         console.log("tuesday");
+//         break;
+//     case 4:
+//         console.log("wednesday");                   
+//         break;
+//     case 5: 
+//         console.log("thursday");
+//         break;
+//     case 6:
+//         console.log("friday");
+//         break;
+//     case 7:
+//         console.log("saturday");
+//         break;
+//     default:
+//         console.log("invalid day number");   
+// for(let i=0;i<=10;i++){
+//     console.log(i);
+// }
+// for(let i=10;i>=0;i--){
+//     console.log(i);
+// }
+// let i=0;
+// while(i<=10){
+//     console.log(i);
+//     i++;
+// }
+// let i=1;
+// do{
+//     console.log(i);
+//     i++;
+// }while(i<=10)
+// let num=10;
+// for(let i=0;i<=10;i++){
+//     res=`${num}*${i}=${num*i}`;
+//     console.log(res);
+// }
+// function add(a,b){
+//     return a+b;
+// }
+//add(10,20)
+//  function sub(a,b){     
+//     console.log(a-b);
+//  }
+// sub(20,10)
+//  function mul(a,b){
+//     console.log(a*b);
+//  }
+// mul(10,20,30)
+// function add(a,b,c){
+//     console.log(a+b);
+//  }
+//  add(20,10)
+// function add(a,b){
+//     console.log(a+b);
+//     console.log(arguments[1]);
+//     console.log(arguments[2]);  
+// }
+// add(20,10,30)
+// function demo(){
+//     let a=20
+//     console.log(a);
+//     console.log(window.a);
+//     console.log(this.a);
+// }demo()
+// function demo(task1){
+//     task1(2,9,(a,b,greeter)=>{
+//         console.log(a*b);
+//         greeter()
+//     })
+// }
+// demo(function add(a,b,task2){
+//      console.log(a+b);
+//      task2(3,2,()=>{
+//         console.log("hello");
+//      })
+// })
+// function demo(task1,task2,tsk3){
+//        task1(20,19);
+//          task2(3,2);
+//          tsk3(10,5);
+// }
+// demo (function add(a,b){
+//     console.log(a+b);
+// },function mul(a,b){
+//     console.log(a*b);
+// },function sub(a,b){
+//     console.log(a-b);
+// })
+// function demo(task1,task2,tsk3){
+//        task1(20,19);
+//          task2(3,2);
+//          tsk3(10);
+// }
+// demo (function add(a,b){
+//     console.log(a+b);
+// },function mul(a,b){
+//     console.log(a*b);
+// },function square(a){
+//     console.log(a*a);
+// })
+// var a=10;
+// {
+//     let a=50;
+//     console.log(a)
+// }
+// console.log(a)
+// function fact(n){
+//     let fact=1;
+//     for( let i=1;i<=n;i++){
+//         fact=fact*i
+//     }
+//     console.log(fact);
+// }
+// fact(5)
+// var a=10;{
+// // }
+// // console.log(a);
+// let a=10;
+// {
+//     let b=20;
+//     console.log(b);
+// }
+// console.log(a);
+let heading=document.getElementById("data")
+let text=document.getElementById("text")
+let photo=document.getElementById("pic")
+let bn=document.getElementById("btn")
+let con=document.getElementById("container")
+bn.addEventListener("click",function(){
+    heading.innerText="226Y1A66C3"
+    text.innerHTML="<b>HEllo everyone</b>"
+    text.style.color="blue"
+    heading.style.color="red"
+    text.backgroundColor="lightgreen"
+    photo.getAttribute("src")
+    photo.setAttribute("src","https://photosfile.com/wp-content/uploads/2022/09/Prabhas-Photos-47-768x1024.jpeg")
+    let ele=document.createElement("p")
+    ele.innerText="addeventlistener excuted"
+    con.appendChild(ele)
+})
+let pin=1234;
+let correct=1234;
+do{
+    pin=234;
+    if (correct!=pin){
+        console.log("enter the valid pin")
+    }
+}
+while(pin==correct){
+    console.log("correct pin")
+}
+
+</script>
+</body>
+</html> 
